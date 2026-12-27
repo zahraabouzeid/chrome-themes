@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Dark",
+  "version": "0.1.0",
+  "description": "A Chrome theme with the colors of GitHub's dark mode.",
+  "theme": {
+    "colors": {
+      "frame": [1, 4, 9],
+      "frame_inactive": [1, 4, 9],
+      "background_tab": [1, 4, 9],
+      "background_tab_inactive": [1, 4, 9],
+      "tab_text": [240, 246, 252],
+      "tab_background_text": [145, 152, 161],
+      "tab_background_text_inactive": [145, 152, 161],
+      "toolbar": [13, 17, 23],
+      "toolbar_text": [240, 246, 252],
+      "toolbar_button_icon": [145, 152, 161],
+      "bookmark_text": [240, 246, 252],
+      "omnibox_background": [33, 40, 48],
+      "omnibox_text": [240, 246, 252],
+      "ntp_background": [13, 17, 23],
+      "ntp_text": [240, 246, 252],
+      "ntp_link": [68, 147, 248]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}

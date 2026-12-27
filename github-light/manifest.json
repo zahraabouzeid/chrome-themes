@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Light",
+  "version": "0.1.0",
+  "description": "A Chrome theme with the colors of GitHub's light mode.",
+  "theme": {
+    "colors": {
+      "frame": [234, 238, 242],
+      "frame_inactive": [234, 238, 242],
+      "background_tab": [234, 238, 242],
+      "background_tab_inactive": [234, 238, 242],
+      "tab_text": [31, 35, 40],
+      "tab_background_text": [89, 99, 110],
+      "tab_background_text_inactive": [89, 99, 110],
+      "toolbar": [255, 255, 255],
+      "toolbar_text": [31, 35, 40],
+      "toolbar_button_icon": [89, 99, 110],
+      "bookmark_text": [31, 35, 40],
+      "omnibox_background": [246, 248, 250],
+      "omnibox_text": [31, 35, 40],
+      "ntp_background": [255, 255, 255],
+      "ntp_text": [31, 35, 40],
+      "ntp_link": [9, 105, 218]
+    },
+    "properties": {
+      "ntp_logo_alternate": 0
+    }
+  }
+}
